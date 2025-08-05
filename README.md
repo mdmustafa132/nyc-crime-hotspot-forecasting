@@ -55,4 +55,19 @@ To forecast future crime hotspots in NYC using historical data and present those
 ---
 
 ## 📁 Project Structure
+nyc-crime-hotspot-forecasting/
+├── data/
+│ ├── nyc_crime_2018_2023.csv
+│ └── nyc_precincts_shapefile/
+├── notebooks/
+│ └── crime_forecasting_arima.ipynb
+├── dashboard/
+│ └── NYC_Crime_Dashboard.pbix
+├── visualizations/
+│ └── hotspot_maps.png
+└── README.md
+
+yaml
+Copy
+Edit
 
